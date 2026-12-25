@@ -1,0 +1,95 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--parchemin);
+    color: var(--encre);
+    line-height: 1.6;
+}
+header{
+    background-color: var(--encre);
+    color: var(--parchemin);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+header a{
+    color: var(--parchemin);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: bolder;
+}
+header a:hover{
+    color: var(--jaune-dore);
+}
+main{
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+.filtres{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+.filtres input,
+.filtres select{
+    padding: 0.6rem 1rem;
+    border: 2px solid var(--encre);
+    border-radius: 6px;
+    background-color: var(--blanc);
+    font-size: 1rem;
+}
+.catalogue{
+    display: grid;
+    grid-template-columns: repeat(auto-fill);
+    gap: 1.5rem;
+}
+.carte-produit{
+    background-color: var(--blanc);
+    border: 2px solid var(--encre);
+    border-radius: 10px;
+    padding: 1.2rem;
+    box-shadow: var(--ombre);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.carte-produit h3{
+    color: var(rouge-brique);
+    margin: 0.8rem 0 0.4rem;
+}
+.prix{
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+button{
+    background-color: var(--rouge-brique);
+    color: var(--blanc);
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius:6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 02s;
+}
+button:hover{
+    background-color: var(--jaune-dore);
+    color: var(--encre);
+}
+footer{
+    background-color: var(--encre);
+    color: var(--parchemin);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+}
