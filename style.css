@@ -1,0 +1,45 @@
+    scroll-behavior: smooth;
+}
+.font-display{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    background-color: #f9f0d9;
+    color: #151217;
+
+}
+.nav, a:hover{
+color: #da001e;
+display: flex;
+padding: 10px;
+}
+header logo{
+    display: flex;
+}
+.card:hover{
+    transform: translateY(-8px);
+}
+.hero-pattern{
+    background-image: radial-gradient(#fdd90 1.5px transparent 1.5);
+    background-size:28px 28px;
+}
+.card-shadow{
+    box-shadow: 6px 6px 0px #151217;
+}
+.card-shadow:hover{
+    box-shadow: 10px 10px 0px #da001e;
+}
+.btn-shadow{
+    box-shadow: 3px 3px 0px #151217;
+}
+.btn -shadow:active{
+    transform:translate(2px ,2px) ;
+    box-shadow: 1px 1px 0px #151217;
+}
+.btn-shadow-golf{
+    box-shadow: 4px 4px 0px #fdd90b;
+}
+.btn-shadow-golf:active{
+    transform: translate(2px ,2px);
+    box-shadow: 2px 2px 0px #fdd90b;
+}
